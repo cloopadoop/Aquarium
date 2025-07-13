@@ -17,6 +17,7 @@ Material:
   - DOODLE_ON
   - FISHEYE_ON
   - GLITCH_ON
+  - HOLOGRAM_ON
   - NEGATIVE_ON
   - OVERLAYMULT_ON
   - OVERLAY_ON
@@ -152,10 +153,10 @@ Material:
     - _HandDrawnSpeed: 5
     - _HitEffectBlend: 1
     - _HitEffectGlow: 5
-    - _HologramBlend: 1
+    - _HologramBlend: 0.094
     - _HologramMaxAlpha: 0.75
-    - _HologramMinAlpha: 0.1
-    - _HologramStripesAmount: 0.042
+    - _HologramMinAlpha: 0
+    - _HologramStripesAmount: 0
     - _HologramStripesSpeed: 4.5
     - _HologramUnmodAmount: 0.036
     - _HsvBright: 1
